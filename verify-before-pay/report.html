@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بلّغ عن رابط مشبوه | اتأكد قبل ما تدفع</title>
+<meta name="description" content="بلّغ عن رابط مشبوه وصلتك رسالته، عشان نحذر غيرك من غير اتهامات غير متحقق منها.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><div class="wrap nav"><a class="logo" href="index.html"><span class="shield">🛡</span><span>اتأكد قبل ما تدفع</span></a>
+<nav><a href="index.html">افحص رابط</a><a href="index.html#guides">أدلة الحماية</a><a href="report.html">بلّغ عن رابط</a></nav></div></header>
+<main class="wrap"><article class="article">
+<h1>بلّغ عن رابط مشبوه</h1>
+<p>وصلك رابط شاكك فيه؟ ابعتهولنا عشان ندرسه ونحذر الناس في الأدلة. <b>ما بننشرش اتهام ضد أي جهة من غير تحقق</b>، وبلاغك مش بيظهر علنًا.</p>
+<div class="callout gold"><b>مهم:</b> ما تبعتش كلمات سر ولا أكواد تحقق ولا بيانات بنكية في البلاغ. الرابط ووصف الرسالة كفاية.</div>
+<form class="report" id="reportForm">
+  <div><label for="rUrl">الرابط المشبوه</label><input id="rUrl" type="text" required placeholder="https://..." style="direction:ltr;text-align:left"></div>
+  <div><label for="rType">نوع الرسالة</label><select id="rType">
+    <option>واتساب</option><option>رسالة SMS</option><option>إيميل</option><option>فيسبوك / سوشيال</option><option>إعلان</option><option>غير كده</option>
+  </select></div>
+  <div><label for="rDesc">الرسالة كانت بتقول إيه؟ (من غير بيانات شخصية)</label><textarea id="rDesc" rows="4" placeholder="مثال: قالوا حسابي هيتقفل وطلبوا أدخل كلمة السر"></textarea></div>
+  <button class="btn" type="submit">احفظ البلاغ على جهازي</button>
+  <button class="btn secondary" type="button" id="mailBtn">ابعت البلاغ بالإيميل</button>
+  <p id="savedMsg" style="color:var(--green)"></p>
+</form>
+<p class="meta">البلاغ بيتحفظ على جهازك بس. زر الإيميل بيفتح برنامج الإيميل عندك برسالة جاهزة، وانت اللي بتقرر تبعتها.</p>
+<script>
+var params=new URLSearchParams(location.search);
+if(params.get('url'))document.getElementById('rUrl').value=params.get('url');
+function collect(){return{url:document.getElementById('rUrl').value.trim(),type:document.getElementById('rType').value,desc:document.getElementById('rDesc').value.trim(),at:new Date().toISOString()};}
+document.getElementById('reportForm').addEventListener('submit',function(e){e.preventDefault();
+  var list=JSON.parse(localStorage.getItem('vbp-reports')||'[]');list.push(collect());
+  localStorage.setItem('vbp-reports',JSON.stringify(list));
+  document.getElementById('savedMsg').textContent='✅ اتحفظ البلاغ على جهازك. شكرًا إنك حذرت غيرك.';});
+document.getElementById('mailBtn').addEventListener('click',function(){var r=collect();
+  var body='الرابط: '+r.url+'\nالنوع: '+r.type+'\nالوصف: '+r.desc;
+  location.href='mailto:a.mahmoudayad@gmail.com?subject='+encodeURIComponent('بلاغ عن رابط مشبوه — اتأكد قبل ما تدفع')+'&body='+encodeURIComponent(body);});
+</script>
+</article></main>
+<footer><div class="wrap"><div class="footer-grid"><div><b>اتأكد قبل ما تدفع</b><br>من Ayad Tech — الإسكندرية، مصر</div>
+<div><a href="privacy.html">سياسة الخصوصية</a> · <a href="terms.html">شروط الاستخدام</a> · <a href="report.html">بلّغ عن رابط</a></div></div>
+<p class="disclaimer">تنبيه: الأداة تعليمية وبتعرض مؤشرات خطر في شكل الرابط فقط، ومش حكم نهائي على أي موقع أو شركة.</p></div></footer>
+</body></html>

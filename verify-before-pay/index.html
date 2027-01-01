@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اتأكد قبل ما تدفع | فحص روابط النصب — Verify Before Pay</title>
+<meta name="description" content="الصق أي رابط جالك في رسالة وهنوضح لك علامات الخطر فيه قبل ما تدفع أو تدخل كلمة سرك. فحص فوري مجاني داخل متصفحك، من غير ما الرابط يتبعت لأي خادم.">
+<meta property="og:title" content="اتأكد قبل ما تدفع — Verify Before Pay">
+<meta property="og:description" content="فحص فوري لعلامات الخطر في الروابط قبل الدفع أو إدخال كلمة السر. مجاني، وبيشتغل داخل متصفحك.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og-cover.svg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b1220">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Verify Before Pay — اتأكد قبل ما تدفع","applicationCategory":"SecurityApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":["ar","en"]}
+</script>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="index.html"><span class="shield">🛡</span><span data-i18n="brand">اتأكد قبل ما تدفع</span></a>
+  <nav>
+    <a href="#checker" data-i18n="navCheck">افحص رابط</a>
+    <a href="#how" data-i18n="navHow">بيشتغل إزاي؟</a>
+    <a href="#guides" data-i18n="navGuides">أدلة الحماية</a>
+    <a href="report.html" data-i18n="navReport">بلّغ عن رابط</a>
+  </nav>
+  <select class="lang-btn" id="langSelect" aria-label="Language / اللغة"></select>
+  <button class="lang-btn" id="installBtn" type="button" hidden data-i18n="installBtn">📲 ثبّت التطبيق</button>
+</div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="badge" data-i18n="badge">فحص مجاني • داخل متصفحك • من غير تسجيل</span>
+    <h1><span data-i18n="h1a">جالك رابط يطلب فلوس أو كلمة سر؟</span><br><span class="grad" data-i18n="h1b">اتأكد قبل ما تدفع.</span></h1>
+    <p data-i18n="heroP">الصق الرابط هنا وهنفككه قدامك: هنوضح علامات الخطر اللي فيه بلغة بسيطة، عشان تقرر بنفسك قبل ما تدوس أو تدفع أو تدخل بياناتك.</p>
+  </div>
+
+  <div class="checker" id="checker">
+    <label for="urlInput" data-i18n="inputLabel">الصق الرابط المشكوك فيه</label>
+    <div class="input-row">
+      <input id="urlInput" type="text" inputmode="url" autocomplete="off" spellcheck="false"
+             placeholder="https://example.com/..." aria-label="URL">
+      <button class="btn" id="checkBtn" type="button" data-i18n="checkBtn">افحص الرابط 🔍</button>
+    </div>
+    <div class="examples">
+      <span data-i18n="tryExample">جرّب مثال:</span>
+      <button class="chip" type="button" data-example="https://paypa1-secure-login.xyz/verify-account">paypa1-secure-login.xyz</button>
+      <button class="chip" type="button" data-example="http://185.220.10.4/whatsapp-otp">185.220.10.4/whatsapp-otp</button>
+      <button class="chip" type="button" data-example="https://www.google.com">google.com</button>
+    </div>
+    <p class="privacy-note" data-i18n="privacyNote">🔒 الفحص بيحصل على جهازك بس. الرابط مش بيتبعت لأي خادم ومش بيتحفظ عندنا.</p>
+  </div>
+
+  <div class="result" id="result" aria-live="polite"></div>
+
+  <section id="how">
+    <h2 data-i18n="howH">بيشتغل إزاي؟</h2>
+    <p class="sub" data-i18n="howSub">إحنا مش بنقول «الموقع ده آمن» ولا «ده نصاب» — الحكم ده محتاج تحقيق. إحنا بنوريك العلامات اللي المحتالين بيستخدموها، وانت تقرر.</p>
+    <div class="grid steps">
+      <div class="card step"><h3 data-i18n="s1h">الصق الرابط</h3><p data-i18n="s1p">من رسالة واتساب أو SMS أو إيميل أو إعلان، زي ما وصلك بالظبط.</p></div>
+      <div class="card step"><h3 data-i18n="s2h">شوف العلامات</h3><p data-i18n="s2p">بنفحص اسم الموقع وتقليد العلامات المعروفة والروابط المختصرة وكلمات الضغط وغيرها، ونشرح كل علامة.</p></div>
+      <div class="card step"><h3 data-i18n="s3h">قرر وشارك</h3><p data-i18n="s3p">لو فيه خطر، ما تدفعش وكلّم الجهة من رقمها الرسمي. وشارك النتيجة مع أهلك قبل ما يقعوا فيها.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-i18n="flagsH">أشهر علامات الخطر</h2>
+    <p class="sub" data-i18n="flagsSub">لو شفت واحدة من دول في رابط جالك، وقّف وفكّر قبل أي خطوة.</p>
+    <div class="grid">
+      <div class="card"><div class="icon">🎭</div><h3 data-i18n="f1h">تقليد اسم شركة</h3><p data-i18n="f1p">حرف متبدل أو زيادة كلمة زي secure أو verify جنب اسم بنك أو شركة معروفة.</p></div>
+      <div class="card"><div class="icon">⏰</div><h3 data-i18n="f2h">استعجال وتهديد</h3><p data-i18n="f2p">«حسابك هيتقفل خلال ساعة» — الضغط بالوقت أسلوب عشان ما تلحقش تفكر.</p></div>
+      <div class="card"><div class="icon">🎁</div><h3 data-i18n="f3h">جائزة ما اشتركتش فيها</h3><p data-i18n="f3p">كسبت موبايل أو فلوس من مسابقة ما دخلتهاش؟ دي بداية النصب غالبًا.</p></div>
+      <div class="card"><div class="icon">🔑</div><h3 data-i18n="f4h">طلب كود أو كلمة سر</h3><p data-i18n="f4p">مفيش بنك ولا شركة محترمة هتطلب كود التحقق اللي وصلك على موبايلك.</p></div>
+      <div class="card"><div class="icon">📱</div><h3 data-i18n="f5h">تحميل تطبيق من رابط</h3><p data-i18n="f5p">التطبيقات الرسمية من متجر جوجل أو آبل بس، مش من رابط في رسالة.</p></div>
+      <div class="card"><div class="icon">💸</div><h3 data-i18n="f6h">ادفع عشان تستلم</h3><p data-i18n="f6p">رسوم شحن أو تفعيل قبل استلام جائزة أو قرض — فلوسك هتروح ومفيش حاجة هتيجي.</p></div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <h2 data-i18n="guidesH">أدلة الحماية</h2>
+    <p class="sub"><span data-i18n="guidesSub"></span> <span data-i18n="guidesNote"></span></p>
+    <div class="grid">
+      <div class="card"><div class="icon">💬</div><h3>سرقة حساب واتساب بكود التحقق</h3><p>إزاي بيخدعوك تديهم الكود، وإزاي تحمي حسابك بخطوتين.</p><a class="more" href="guides/whatsapp-code-scam.html">اقرأ الدليل ←</a></div>
+      <div class="card"><div class="icon">🏦</div><h3>رسائل البنوك المزيفة</h3><p>رسالة شكلها من البنك تطلب تحديث بياناتك — تعرفها إزاي وتتصرف إزاي.</p><a class="more" href="guides/fake-bank-sms.html">اقرأ الدليل ←</a></div>
+      <div class="card"><div class="icon">🧑‍💼</div><h3>إعلانات الوظائف الوهمية</h3><p>شغل من البيت بمرتب كبير مقابل رسوم تسجيل — العلامات والبديل الآمن.</p><a class="more" href="guides/fake-job-scam.html">اقرأ الدليل ←</a></div>
+      <div class="card"><div class="icon">🪙</div><h3>نصب العملات الرقمية والمحافظ</h3><p>عبارة الاسترداد خط أحمر، ووعود مضاعفة الفلوس دايمًا كذب.</p><a class="more" href="guides/crypto-wallet-scam.html">اقرأ الدليل ←</a></div>
+      <div class="card"><div class="icon">🛒</div><h3>عروض التسوق الوهمية</h3><p>خصم 90% والدفع مقدمًا — إزاي تتأكد من أي متجر قبل ما تدفع.</p><a class="more" href="guides/fake-shopping-offers.html">اقرأ الدليل ←</a></div>
+      <div class="card"><div class="icon">🚨</div><h3 data-i18n="reportCardH">وصلك رابط مشبوه؟</h3><p data-i18n="reportCardP">بلّغ عنه عشان نحذر غيرك، من غير ما ننشر اتهام ضد حد من غير تحقق.</p><a class="more" href="report.html" data-i18n="reportCardA">بلّغ هنا ←</a></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 data-i18n="faqH">أسئلة شائعة</h2>
+    <details><summary data-i18n="q1">هل الفحص ده بيقول الموقع آمن أو نصاب؟</summary><p data-i18n="a1">لا. إحنا بنعرض علامات خطر قابلة للملاحظة في شكل الرابط نفسه. غياب العلامات مش ضمان أمان، ووجودها مش إثبات نصب — لكنه سبب قوي تتأكد من الجهة الرسمية قبل الدفع.</p></details>
+    <details><summary data-i18n="q2">هل الرابط اللي بفحصه بيتحفظ عندكم؟</summary><p data-i18n="a2">لا. التحليل كله بيحصل داخل متصفحك بكود جافاسكريبت، ومفيش أي بيانات بتتبعت لخادم.</p></details>
+    <details><summary data-i18n="q3">دفعت فعلًا أو دخلت كلمة سري، أعمل إيه؟</summary><p data-i18n="a3">غيّر كلمة السر فورًا من الموقع الرسمي، فعّل التحقق بخطوتين، وكلّم بنكك من الرقم اللي على ظهر الكارت لوقف أي عملية، وبلّغ مباحث الإنترنت في بلدك.</p></details>
+    <details><summary data-i18n="q4">الموقع مجاني؟ بيكسب منين؟</summary><p data-i18n="a4">الفحص مجاني بالكامل. الموقع ممكن يعرض إعلانات مستقبلًا عشان يستمر، والإعلانات مش هتأثر على نتيجة الفحص أبدًا.</p></details>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <div class="footer-grid">
+    <div><b data-i18n="brand">اتأكد قبل ما تدفع</b><br><span data-i18n="byLine">من Ayad Tech — الإسكندرية، مصر</span></div>
+    <div>
+      <a href="privacy.html" data-i18n="privacy">سياسة الخصوصية</a> ·
+      <a href="terms.html" data-i18n="terms">شروط الاستخدام</a> ·
+      <a href="report.html" data-i18n="navReport">بلّغ عن رابط</a>
+    </div>
+  </div>
+  <p class="disclaimer" data-i18n="disclaimer">تنبيه: الأداة دي تعليمية وبتعرض مؤشرات خطر في شكل الرابط فقط، ومش حكم نهائي على أي موقع أو شركة، ومش بديل عن التأكد من الجهة الرسمية. ما بننشرش اتهامات ضد أي جهة من غير تحقق.</p>
+</div></footer>
+
+<script src="checker.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
