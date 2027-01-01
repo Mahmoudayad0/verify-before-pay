@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mahmoudayad0.github.io/verify-before-pay/sitemap.xml
+Sitemap: https://verify-before-pay.vercel.app/sitemap.xml
