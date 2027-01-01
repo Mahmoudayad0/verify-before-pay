@@ -81,7 +81,7 @@
     var lines = [t('shareTitle'), level, t('scoreLabel') + ': ' + r.score + '/100',
       t('domainLabel') + ' ' + (r.registrableDomain || r.input)];
     r.indicators.slice(0, 5).forEach(function (i) { lines.push('• ' + t('ind_' + i.id + '_t')); });
-    lines.push(location.href.split('#')[0]);
+    lines.push(location.origin + location.pathname + '?lang=' + lang + '&url=' + encodeURIComponent(r.input));
     return lines.join('\n');
   }
 
